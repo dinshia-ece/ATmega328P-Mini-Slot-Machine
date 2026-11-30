@@ -25,9 +25,10 @@ The system uses Embedded C programming to implement the game logic and determine
 
 ## Software and Tools
 
-- Embedded C
-- Arduino IDE
-- Proteus Design Suite
+- Arduino IDE – For writing and uploading the program.
+- Proteus Design Suite – For circuit design and simulation.
+- Embedded C/C++ – For microcontroller programming.
+- ATmega328P – Main microcontroller.
 
 ## Circuit Simulation
 
